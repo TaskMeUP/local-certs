@@ -1,0 +1,1 @@
+export { LogMeupCert, certArguments } from "./local-cert";
